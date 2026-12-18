@@ -11,4 +11,4 @@
 {"date": "2026-11-12", "verdict": "GOOD", "lesson": "Abstain when the expected edge is negative, even if the market moves positively."}
 {"date": "2026-11-13", "verdict": "GOOD", "lesson": "Abstain when agent disagreement flags uncertainty to avoid negative returns"}
 {"date": "2026-12-17", "verdict": "BAD", "lesson": "When the conformal set indicates a clear direction and the probability is high, waiting can forfeit easy gains."}
-{"date": "2026-12-18", "verdict": "BAD", "lesson": "Abstaining missed a positive 7.4% return; ensure edge estimates capture true upside before skipping trades."}
+{"date": "2026-12-18", "verdict": "BAD", "lesson": "Abstaining when the model predicts a negative edge can forfeit positive returns; ensure edge estimates are reliable before skipping trades."}
