@@ -13,4 +13,4 @@
 {"date": "2026-12-17", "verdict": "BAD", "lesson": "When the conformal set indicates a clear direction and the probability is high, waiting can forfeit easy gains."}
 {"date": "2026-12-18", "verdict": "BAD", "lesson": "Reevaluate edge estimation since a negative edge led to abstaining despite a positive 7.4% return."}
 {"date": "2026-12-22", "verdict": "GOOD", "lesson": "Abstain when the expected edge is below the required threshold to avoid losses."}
-{"date": "2026-12-23", "verdict": "BAD", "lesson": "Abstaining when the expected edge is zero can forfeit positive returns; ensure the edge exceeds the threshold before skipping a trade."}
+{"date": "2026-12-23", "verdict": "BAD", "lesson": "Abstaining caused a missed positive return; re‑evaluate gate thresholds to avoid skipping small edges."}
