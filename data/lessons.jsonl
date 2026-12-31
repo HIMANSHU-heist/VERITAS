@@ -17,3 +17,4 @@
 {"date": "2026-12-24", "verdict": "GOOD", "lesson": "Abstain when the expected edge is negative, as trading would likely lose money."}
 {"date": "2026-12-29", "verdict": "GOOD", "lesson": "Abstain when the expected edge is negative to avoid losses"}
 {"date": "2026-12-30", "verdict": "GOOD", "lesson": "Abstain when the expected edge is negative to avoid losses"}
+{"date": "2026-12-31", "verdict": "BAD", "lesson": "Even with a negative edge estimate, the market moved up; consider a lower threshold for trading when the actual return exceeds the cost."}
